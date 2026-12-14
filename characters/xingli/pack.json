@@ -38,39 +38,39 @@
   "license": "All-Rights-Reserved",
   "i18n": {
     "zh-CN": {
-      "name": "星璃",
-      "studioTitle": "星璃 Studio",
+      "name": "达妮娅",
+      "studioTitle": "达妮娅 Studio",
       "tagline": "粉蓝星发 · 黑猫玩偶 · 42 件精模",
-      "featureHint": "纸人发箍、蓝钻吊坠与黑猫玩偶随动作摇曳",
-      "keywords": "星璃 xingli 粉发 蓝发 黑猫 玩偶 星星眼 红手套 换角色 switch character"
+      "featureHint": "纸人发箍、蓝钻吊坠与黑猫玩偶随动作呈现",
+      "keywords": "达妮娅 dania 粉发 蓝发 黑猫 玩偶 星星眼 红手套 换角色 switch character"
     },
     "zh-TW": {
-      "name": "星璃",
-      "studioTitle": "星璃 Studio",
+      "name": "達妮婭",
+      "studioTitle": "達妮婭 Studio",
       "tagline": "粉藍星髮 · 黑貓玩偶 · 42 件精模",
-      "featureHint": "紙人髮箍、藍鑽吊墜與黑貓玩偶隨動作搖曳",
-      "keywords": "星璃 xingli 粉髮 藍髮 黑貓 玩偶 星星眼 紅手套 換角色 switch character"
+      "featureHint": "紙人髮箍、藍鑽吊墜與黑貓玩偶隨動作呈現",
+      "keywords": "達妮婭 dania 粉髮 藍髮 黑貓 玩偶 星星眼 紅手套 換角色 switch character"
     },
     "en": {
-      "name": "Xingli",
-      "studioTitle": "Xingli Studio",
+      "name": "Dania",
+      "studioTitle": "Dania Studio",
       "tagline": "Starry Pink-Blue · Cat Plushie · 42 Parts",
-      "featureHint": "Crystal chain pendant, cat plushie and side locks sway with motion",
-      "keywords": "xingli pink hair starry crystal cat plushie red gloves switch character"
+      "featureHint": "Crystal chain pendant, cat plushie and side locks with 3D head turn",
+      "keywords": "dania pink hair starry crystal cat plushie red gloves switch character"
     },
     "ja": {
-      "name": "星璃",
-      "studioTitle": "星璃 Studio",
+      "name": "ダーニャ",
+      "studioTitle": "ダーニャ Studio",
       "tagline": "星屑ピンク髪 · 黒猫ぬいぐるみ · 42パーツ",
-      "featureHint": "青い結晶ペンダントや黒猫ぬいぐるみが動きに合わせて揺れる",
-      "keywords": "星璃 xingli ピンク髪 黒猫 ぬいぐるみ キャラ切替"
+      "featureHint": "青い結晶ペンダントと黒猫ぬいぐるみ・立体転頭対応",
+      "keywords": "ダーニャ dania ピンク髪 黒猫 ぬいぐるみ キャラ切替"
     },
     "ko": {
-      "name": "성리",
-      "studioTitle": "성리 Studio",
+      "name": "다니아",
+      "studioTitle": "다니아 Studio",
       "tagline": "별빛 핑크 헤어 · 흑묘 인형 · 42파츠",
-      "featureHint": "푸른 크리스탈 펜던트와 흑묘 인형이 움직임에 맞춰 흔들립니다",
-      "keywords": "성리 xingli 핑크 헤어 흑묘 인형 캐릭터 전환"
+      "featureHint": "푸른 크리스탈 펜던트와 흑묘 인형 · 3D 고개 돌림 지원",
+      "keywords": "다니아 dania 핑크 헤어 흑묘 인형 캐릭터 전환"
     }
   }
 }

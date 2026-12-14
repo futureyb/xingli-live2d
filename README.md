@@ -1,4 +1,4 @@
-# 星璃 (Xingli) · Live2D Studio Package
+# 达妮娅 (Dania) · Live2D Studio Package
 
 42-layer zero-SDK WebGL2 Live2D character pack with 3D aceTurn support for [LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio).
 

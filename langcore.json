@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "name": {
-    "zh-CN": "星璃 Live2D 角色包",
-    "zh-TW": "星璃 Live2D 角色包",
-    "en": "Xingli Live2D Package",
-    "ja": "星璃 Live2D キャラクターパック",
-    "ko": "성리 Live2D 캐릭터 팩"
+    "zh-CN": "达妮娅 Live2D 角色包",
+    "zh-TW": "達妮婭 Live2D 角色包",
+    "en": "Dania Live2D Package",
+    "ja": "ダーニャ Live2D キャラクターパック",
+    "ko": "다니아 Live2D 캐릭터 팩"
   },
-  "description": "42-part zero-SDK WebGL2 Live2D character pack with 3D SkullSurface faceTurn for LangCore Live2D Studio.",
+  "description": "Dania (达妮娅) — 42-part zero-SDK WebGL2 Live2D character pack with 3D faceTurn.",
   "author": "futureyb",
   "license": "All-Rights-Reserved",
   "characters": [
