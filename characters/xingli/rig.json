@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "dania-starry-crystal-nb3-rgba",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "headPivot": [
     575.75,
     450.63
@@ -1302,12 +1302,12 @@
       "src": "parts/eye_R_crease.png",
       "bounds": {
         "x": 518,
-        "y": 377,
+        "y": 378,
         "w": 42,
         "h": 16
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 0.62
     },
     {
       "id": "eye_R_closed",
@@ -1324,7 +1324,7 @@
       "src": "parts/eye_R_closed.png",
       "bounds": {
         "x": 518,
-        "y": 381,
+        "y": 386,
         "w": 46,
         "h": 18
       },
@@ -1504,12 +1504,12 @@
       "src": "parts/eye_L_crease.png",
       "bounds": {
         "x": 591,
-        "y": 375,
+        "y": 377,
         "w": 42,
-        "h": 17
+        "h": 16
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 0.62
     },
     {
       "id": "eye_L_closed",
@@ -1526,7 +1526,7 @@
       "src": "parts/eye_L_closed.png",
       "bounds": {
         "x": 588,
-        "y": 381,
+        "y": 386,
         "w": 46,
         "h": 18
       },
