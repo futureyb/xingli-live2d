@@ -1,10 +1,10 @@
 {
   "schema": 2,
   "modelName": "dania-starry-crystal-nb3-rgba",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "headPivot": [
     575.75,
-    450.6
+    450.63
   ],
   "neckPivot": [
     575.75,
@@ -117,14 +117,14 @@
       "zIndex": 3,
       "pivot": [
         575.75,
-        462.25
+        456.63
       ],
       "meshCols": 6,
       "meshRows": 4,
       "src": "parts/neck_shadow.png",
       "bounds": {
         "x": 541,
-        "y": 441,
+        "y": 436,
         "w": 71,
         "h": 43
       },
@@ -272,7 +272,7 @@
       "zIndex": 10,
       "pivot": [
         575.75,
-        456.25
+        450.63
       ],
       "meshCols": 14,
       "meshRows": 14,
@@ -459,9 +459,9 @@
       "src": "parts/eye_R_lashes_upper.png",
       "bounds": {
         "x": 513,
-        "y": 376,
+        "y": 377,
         "w": 50,
-        "h": 23
+        "h": 22
       },
       "visible": true,
       "opacity": 1
@@ -481,9 +481,9 @@
       "src": "parts/eye_R_crease.png",
       "bounds": {
         "x": 518,
-        "y": 376,
-        "w": 43,
-        "h": 17
+        "y": 377,
+        "w": 42,
+        "h": 16
       },
       "visible": true,
       "opacity": 1
@@ -661,9 +661,9 @@
       "src": "parts/eye_L_lashes_upper.png",
       "bounds": {
         "x": 588,
-        "y": 375,
+        "y": 376,
         "w": 50,
-        "h": 23
+        "h": 22
       },
       "visible": true,
       "opacity": 1
@@ -682,9 +682,9 @@
       "meshRows": 2,
       "src": "parts/eye_L_crease.png",
       "bounds": {
-        "x": 589,
+        "x": 591,
         "y": 375,
-        "w": 44,
+        "w": 42,
         "h": 17
       },
       "visible": true,
@@ -728,7 +728,7 @@
       "bounds": {
         "x": 559,
         "y": 417,
-        "w": 33,
+        "w": 34,
         "h": 28
       },
       "visible": true,
@@ -771,10 +771,10 @@
       "meshRows": 2,
       "src": "parts/mouth_teeth.png",
       "bounds": {
-        "x": 564,
+        "x": 562,
         "y": 418,
-        "w": 23,
-        "h": 8
+        "w": 28,
+        "h": 12
       },
       "visible": true,
       "opacity": 1,
@@ -816,10 +816,10 @@
       "meshRows": 6,
       "src": "parts/mouth_pout.png",
       "bounds": {
-        "x": 541,
-        "y": 416,
-        "w": 70,
-        "h": 29
+        "x": 564,
+        "y": 420,
+        "w": 24,
+        "h": 25
       },
       "visible": true,
       "opacity": 1

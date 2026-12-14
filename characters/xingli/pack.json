@@ -21,7 +21,6 @@
       "alpha": 0.12,
       "offsetY": 8
     },
-    "lashBend": true,
     "eyeGaze": {
       "irisX": 8.5,
       "irisUpY": 3.4,
