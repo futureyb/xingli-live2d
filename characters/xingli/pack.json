@@ -18,8 +18,8 @@
   },
   "render": {
     "bangsShadow": {
-      "alpha": 0.2,
-      "offsetY": 11
+      "alpha": 0.055,
+      "offsetY": 4
     },
     "collarTop": 0.302,
     "eyeGaze": {
