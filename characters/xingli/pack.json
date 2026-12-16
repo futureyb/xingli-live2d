@@ -18,21 +18,21 @@
   },
   "render": {
     "bangsShadow": {
-      "alpha": 0.055,
-      "offsetY": 4
+      "alpha": 0.06,
+      "offsetY": 6
     },
     "collarTop": 0.302,
     "eyeGaze": {
-      "irisX": 8.5,
-      "irisUpY": 3.4,
-      "irisDownY": 5.8,
-      "pupilX": 8.5,
-      "pupilUpY": 3.4,
-      "pupilDownY": 5.8,
-      "highlightMainX": 9,
-      "highlightMainY": 4.5,
-      "highlightSubX": 8,
-      "highlightSubY": 4.2
+      "irisX": 9.5,
+      "irisUpY": 3.8,
+      "irisDownY": 6.5,
+      "pupilX": 9.5,
+      "pupilUpY": 3.8,
+      "pupilDownY": 6.5,
+      "highlightMainX": 10,
+      "highlightMainY": 5,
+      "highlightSubX": 9,
+      "highlightSubY": 4.6
     }
   },
   "license": "All-Rights-Reserved",
