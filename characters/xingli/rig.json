@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "dania-starry-crystal-nb3-rgba",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "headPivot": [
     899.92,
     703.85
@@ -882,7 +882,7 @@
         "x": 998,
         "y": 360,
         "w": 200,
-        "h": 432
+        "h": 420
       },
       "visible": true,
       "opacity": 1
